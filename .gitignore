@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Databases
+*.db
+*.sqlite3
+
+# Generated reports (keep the backend/reports/ package source)
+generated_reports/
+reports_output/
+*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+Flask-CORS
+python-dotenv
+boto3
+azure-identity
+azure-mgmt-authorization
+azure-mgmt-storage
+msgraph-core
+networkx
+reportlab
+pytest
