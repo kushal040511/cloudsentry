@@ -22,3 +22,9 @@ reports_output/
 .DS_Store
 .vscode/
 .idea/
+
+# Runtime data (demo cloud working copy, SQLite, live snapshots)
+instance/
+
+# Scratch copies
+Claude outputs/

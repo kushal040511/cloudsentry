@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | CloudSentry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/theme-sky.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/motion.css') }}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 7.5 5.1 13.3 12 15 6.9-1.7 12-7.5 12-15V7z' fill='%231f6fd1'/%3E%3C/svg%3E">
+</head>
+<body class="login-body">
+  <header class="login-top">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v8c0 7.5 5.1 13.3 12 15 6.9-1.7 12-7.5 12-15V7z"/><path class="brand-cut" d="M10 16h12M16 10v12"/></svg>
+      <span>CloudSentry</span>
+    </div>
+    <span class="tag">Multi-cloud IAM security</span>
+  </header>
+
+  <div class="login-wrap">
+    <section class="login-hero-text" aria-label="About CloudSentry">
+      <h1>CLOUDSENTRY</h1>
+      <p>Find and fix risky permissions in AWS and Azure before an attacker uses them.</p>
+      <div class="hero-tags"><span>21 rules</span><span>Attack paths</span><span>Auto-remediation</span><span>Compliance</span></div>
+    </section>
+
+    <div>
+      <main class="login-card widget">
+        <h2 class="widget-head">Sign in</h2>
+        <div class="widget-body">
+          {% if error %}<p class="err" role="alert">{{ error }}</p>{% endif %}
+          <form method="post" class="login-form">
+            <label class="u"><span class="sr-only">Username</span><input name="username" placeholder="Your username" autocomplete="username" required autofocus></label>
+            <label class="p"><span class="sr-only">Password</span><input name="password" type="password" placeholder="Password" autocomplete="current-password" required></label>
+            <button class="btn btn-lg" type="submit">Sign in</button>
+          </form>
+        </div>
+      </main>
+      {% if demo_mode %}
+      <section class="widget">
+        <h2 class="widget-head">Demo accounts</h2>
+        <div class="widget-body demo-users">
+          <button type="button" data-u="admin" data-p="admin123"><span>admin</span><span>approves &amp; applies fixes</span></button>
+          <button type="button" data-u="analyst" data-p="analyst123"><span>analyst</span><span>scans, requests fixes</span></button>
+          <button type="button" data-u="viewer" data-p="viewer123"><span>viewer</span><span>read only</span></button>
+        </div>
+      </section>
+      <script>
+        document.querySelectorAll(".demo-users button").forEach(b => b.onclick = () => {
+          document.querySelector("[name=username]").value = b.dataset.u;
+          document.querySelector("[name=password]").value = b.dataset.p;
+          document.querySelector(".login-form").submit();
+        });
+      </script>
+      {% endif %}
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='js/motion.js') }}"></script>
+</body>
+</html>

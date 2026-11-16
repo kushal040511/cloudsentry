@@ -1,0 +1,18 @@
+{
+  "AccountId": "418297305561",
+  "AccountAlias": "acme-prod",
+  "AccountSummary": {
+    "AccountMFAEnabled": 1,
+    "Users": 4,
+    "Roles": 3
+  },
+  "PasswordPolicy": {
+    "MinimumPasswordLength": 14,
+    "RequireSymbols": true,
+    "RequireNumbers": true,
+    "RequireUppercaseCharacters": true,
+    "RequireLowercaseCharacters": true,
+    "PasswordReusePrevention": 24,
+    "MaxPasswordAge": 90
+  }
+}

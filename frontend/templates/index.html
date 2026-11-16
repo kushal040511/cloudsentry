@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudSentry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/theme-sky.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/motion.css') }}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 7.5 5.1 13.3 12 15 6.9-1.7 12-7.5 12-15V7z' fill='%231f6f78'/%3E%3C/svg%3E">
+</head>
+<body data-demo-mode="{{ 'true' if demo_mode else 'false' }}">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="shell">
+    <aside class="rail">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v8c0 7.5 5.1 13.3 12 15 6.9-1.7 12-7.5 12-15V7z"/><path class="brand-cut" d="M10 16h12M16 10v12"/></svg>
+        <span>CloudSentry</span>
+      </div>
+
+      <nav class="nav" aria-label="Main">
+        <span class="nav-group">Analyse</span>
+        <a href="#overview" data-view="overview">Overview</a>
+        <a href="#findings" data-view="findings">Findings <span class="nav-count" id="nav-findings-count"></span></a>
+        <a href="#paths" data-view="paths">Attack paths <span class="nav-count" id="nav-paths-count"></span></a>
+        <a href="#graph" data-view="graph">Permission graph</a>
+        <a href="#access" data-view="access">Access explorer</a>
+        <span class="nav-group">Act</span>
+        <a href="#fixplan" data-view="fixplan">Fix plan</a>
+        <a href="#leastpriv" data-view="leastpriv">Least privilege</a>
+        <a href="#approvals" data-view="approvals">Approvals <span class="nav-count" id="nav-approvals-count"></span></a>
+        <span class="nav-group">Govern</span>
+        <a href="#compliance" data-view="compliance">Compliance</a>
+        <a href="#alerts" data-view="alerts">Alerts <span class="nav-badge" id="nav-alerts-count" hidden></span></a>
+        <a href="#audit" data-view="audit">Audit log <span class="nav-count" id="nav-audit-count"></span></a>
+        <a href="#rules" data-view="rules">Rules <span class="nav-count" id="nav-rules-count"></span></a>
+        <a href="#settings" data-view="settings">Settings</a>
+      </nav>
+
+      <div class="rail-foot">
+        <div class="mode" id="mode-badge" hidden>
+          <strong>Demo cloud</strong>
+          <span>A simulated AWS + Azure estate in real API format. Fixes really change it; reset any time.</span>
+        </div>
+        <div class="mode mode-live" id="live-badge" hidden>
+          <strong>Live cloud</strong>
+          <span id="live-badge-text">Scanning your real AWS / Azure accounts.</span>
+        </div>
+        <div class="health" id="health"><span class="dot"></span><span id="health-text">Checking API…</span></div>
+      </div>
+    </aside>
+
+    <main id="main" class="main" tabindex="-1">
+      <!-- Global action bar -->
+      <div class="actionbar" role="toolbar" aria-label="Scan actions">
+        <button type="button" class="btn btn-lg" id="btn-scan">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3"/></svg>
+          Run scan
+        </button>
+        <span class="last-scan" id="last-scan"></span>
+        <span class="bar-spacer"></span>
+        <div class="menu" id="drift-menu" hidden>
+          <button type="button" class="btn btn-ghost" id="btn-drift" aria-haspopup="true" aria-expanded="false">Simulate drift ▾</button>
+          <div class="menu-pop" id="drift-pop" role="menu" hidden></div>
+        </div>
+        <div class="menu" id="export-menu">
+          <button type="button" class="btn btn-ghost" id="btn-export" aria-haspopup="true" aria-expanded="false">Export ▾</button>
+          <div class="menu-pop menu-narrow" id="export-pop" role="menu" hidden>
+            <a role="menuitem" href="/api/reports/latest.pdf"><b>PDF report</b><span>Findings, attack paths, compliance, changes</span></a>
+            <a role="menuitem" href="/api/export/findings.csv"><b>Findings (CSV)</b><span>For Excel or a ticketing tool</span></a>
+            <a role="menuitem" href="/api/export/scan.json"><b>Full scan (JSON)</b><span>Everything the API returns</span></a>
+          </div>
+        </div>
+        <button type="button" class="btn btn-ghost" id="btn-reset" hidden>Reset demo</button>
+        <a href="#alerts" class="bell" id="bell" aria-label="Alerts"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 11V7a4 4 0 0 1 8 0v4l1.2 1.5H2.8zM6.5 14a1.6 1.6 0 0 0 3 0"/></svg><span id="bell-count" hidden></span></a>
+        <div class="user-chip"><span id="user-chip"></span><a href="/logout">Sign out</a></div>
+      </div>
+
+      <div class="banner" id="banner" role="status" hidden></div>
+      <div class="cloudline" id="cloudline" hidden></div>
+
+      <!-- Overview -->
+      <section class="view" id="view-overview" aria-labelledby="overview-title">
+        <header class="page-head">
+          <h1 id="overview-title" class="headline"></h1>
+          <p class="scan-meta" id="scan-meta"></p>
+          <a class="hero-cta" href="#paths">View attack paths</a>
+        </header>
+
+        <div class="kpis" id="kpis"></div>
+
+        <div class="lead-path" id="lead-path"></div>
+
+        <div class="overview-grid">
+          <section class="panel" aria-labelledby="posture-title">
+            <h2 id="posture-title">Findings by severity</h2>
+            <div class="sev-bar" id="sev-bar" role="img"></div>
+            <ul class="sev-legend" id="sev-legend"></ul>
+            <h3 class="subhead">Posture over time</h3>
+            <div id="trend" class="trend"></div>
+            <h3 class="subhead">Scanned</h3>
+            <ul class="accounts" id="accounts"></ul>
+          </section>
+
+          <section class="panel" aria-labelledby="fixfirst-title">
+            <h2 id="fixfirst-title">Fix these first</h2>
+            <p class="panel-note">Ranked by risk score: severity × attack paths the fix closes × data sensitivity.</p>
+            <ol class="fix-list" id="fix-list"></ol>
+          </section>
+        </div>
+      </section>
+
+      <!-- Findings -->
+      <section class="view" id="view-findings" aria-labelledby="findings-title" hidden>
+        <header class="page-head">
+          <h1 id="findings-title" class="title">Findings</h1>
+          <p class="page-intro">Every misconfiguration found by rule matching, with its risk score and whether CloudSentry can fix it automatically.</p>
+        </header>
+
+        <form class="filters" id="filters" role="search" onsubmit="return false">
+          <label class="search">
+            <span class="sr-only">Search findings</span>
+            <input type="search" id="q" placeholder="Search by title, resource, account or rule ID" autocomplete="off">
+          </label>
+          <fieldset class="seg" id="f-provider">
+            <legend class="sr-only">Cloud provider</legend>
+            <label><input type="radio" name="provider" value="all" checked><span>All clouds</span></label>
+            <label><input type="radio" name="provider" value="aws"><span>AWS</span></label>
+            <label><input type="radio" name="provider" value="azure"><span>Azure</span></label>
+          </fieldset>
+          <fieldset class="sev-toggles" id="f-severity">
+            <legend class="sr-only">Severity</legend>
+          </fieldset>
+          <fieldset class="seg" id="f-status">
+            <legend class="sr-only">Status</legend>
+            <label><input type="radio" name="status" value="open" checked><span>Open</span></label>
+            <label><input type="radio" name="status" value="resolved"><span>Resolved <b id="resolved-count"></b></span></label>
+          </fieldset>
+        </form>
+
+        <div class="table-wrap">
+          <table class="findings" id="findings-table">
+            <thead id="findings-head"></thead>
+            <tbody id="findings-body"></tbody>
+          </table>
+          <div class="empty" id="findings-empty" hidden>
+            <p id="findings-empty-text">No findings match these filters.</p>
+            <button type="button" class="btn" id="clear-filters">Clear filters</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Attack paths -->
+      <section class="view" id="view-paths" aria-labelledby="paths-title" hidden>
+        <header class="page-head">
+          <h1 id="paths-title" class="title">Attack paths</h1>
+          <p class="page-intro">Breadth-first search from every entry point an attacker could use to every confidential resource. Each path is the shortest chain. Break any link to close it.</p>
+        </header>
+        <div id="path-list" class="path-list"></div>
+      </section>
+
+      <!-- Graph -->
+      <section class="view" id="view-graph" aria-labelledby="graph-title" hidden>
+        <header class="page-head">
+          <h1 id="graph-title" class="title">Permission graph</h1>
+          <p class="page-intro">The normalised AWS + Azure model as one directed graph. Pick an entry point and watch breadth-first search explore it level by level.</p>
+        </header>
+        <div class="graph-tools">
+          <label>Entry point
+            <select id="g-entry"></select>
+          </label>
+          <button type="button" class="btn" id="g-run">Animate BFS</button>
+          <label>Highlight path
+            <select id="g-path"><option value="">None</option></select>
+          </label>
+          <span class="g-legend" id="g-legend"></span>
+        </div>
+        <div class="graph-wrap"><svg id="graph" role="img" aria-label="Permission graph"></svg></div>
+        <ol class="bfs-log" id="bfs-log" aria-live="polite"></ol>
+      </section>
+
+      <!-- Fix plan (optimiser) -->
+      <section class="view" id="view-fixplan" aria-labelledby="fixplan-title" hidden>
+        <header class="page-head">
+          <h1 id="fixplan-title" class="title">Fix plan</h1>
+          <p class="page-intro">The fewest, cheapest fixes that close <b>every</b> attack path. This is a hitting-set problem: CloudSentry compares a fast greedy answer with an exhaustive search that proves the optimum. Automatic fixes cost 1, manual ones 3.</p>
+        </header>
+        <div id="fixplan-body"><p class="panel-note">Calculating…</p></div>
+      </section>
+
+      <!-- Access explorer -->
+      <section class="view" id="view-access" aria-labelledby="access-title" hidden>
+        <header class="page-head">
+          <h1 id="access-title" class="title">Access explorer</h1>
+          <p class="page-intro">Ask the graph two questions. <b>What can this identity reach?</b> runs BFS forwards from the identity. <b>Who can reach this resource?</b> runs BFS on the reversed graph, from the resource back to every identity and entry point.</p>
+        </header>
+        <div class="access-tabs seg" role="tablist">
+          <label><input type="radio" name="access-mode" value="identity" checked><span>What can this identity reach?</span></label>
+          <label><input type="radio" name="access-mode" value="resource"><span>Who can reach this resource?</span></label>
+        </div>
+        <div class="graph-tools"><label id="access-label">Identity <select id="access-select"></select></label></div>
+        <div id="access-body"></div>
+      </section>
+
+      <!-- Least privilege -->
+      <section class="view" id="view-leastpriv" aria-labelledby="lp-title" hidden>
+        <header class="page-head">
+          <h1 id="lp-title" class="title">Least-privilege generator</h1>
+          <p class="page-intro">Learns what each identity really does from its CloudTrail or Azure activity logs (ignoring calls flagged as suspicious) and writes a policy that allows exactly that. Then it proves the new policy still allows every observed call and re-runs BFS to show which attack paths disappear.</p>
+        </header>
+        <div class="graph-tools"><label>Identity <select id="lp-select"></select></label></div>
+        <div id="lp-body"></div>
+      </section>
+
+      <!-- Approvals -->
+      <section class="view" id="view-approvals" aria-labelledby="approvals-title" hidden>
+        <header class="page-head">
+          <h1 id="approvals-title" class="title">Approvals</h1>
+          <p class="page-intro">Analysts request fixes; admins approve or reject them. With the two-person rule on (Settings), nobody can approve their own request.</p>
+        </header>
+        <div class="table-wrap">
+          <table class="findings">
+            <thead><tr><th scope="col">Requested</th><th scope="col">Finding</th><th scope="col">Status</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead>
+            <tbody id="approvals-body"></tbody>
+          </table>
+          <div class="empty" id="approvals-empty" hidden><p>No fix requests yet. Analysts can request one from any finding's detail panel.</p></div>
+        </div>
+      </section>
+
+      <!-- Compliance -->
+      <section class="view" id="view-compliance" aria-labelledby="compliance-title" hidden>
+        <header class="page-head">
+          <h1 id="compliance-title" class="title">Compliance</h1>
+          <p class="page-intro">Each rule is mapped to controls in NIST SP 800-53, the CIS AWS Foundations Benchmark and the Microsoft cloud security benchmark. A control fails while any finding mapped to it is open.</p>
+        </header>
+        <div id="compliance-body"></div>
+      </section>
+
+      <!-- Alerts -->
+      <section class="view" id="view-alerts" aria-labelledby="alerts-title" hidden>
+        <header class="page-head">
+          <h1 id="alerts-title" class="title">Alerts</h1>
+          <p class="page-intro">Raised when a scan finds a new high or critical finding, a new attack path, suspicious activity, a guardrail action or a fix waiting for approval. Add a webhook in Settings to send them to Slack or Teams.</p>
+        </header>
+        <div class="table-wrap">
+          <table class="findings audit-table">
+            <thead><tr><th scope="col">Time</th><th scope="col">Type</th><th scope="col">Alert</th></tr></thead>
+            <tbody id="alerts-body"></tbody>
+          </table>
+          <div class="empty" id="alerts-empty" hidden><p>No alerts yet. Try Simulate drift.</p></div>
+        </div>
+      </section>
+
+      <!-- Settings -->
+      <section class="view" id="view-settings" aria-labelledby="settings-title" hidden>
+        <header class="page-head">
+          <h1 id="settings-title" class="title">Settings</h1>
+          <p class="page-intro">Continuous enforcement: scan on a schedule, let guardrails fix chosen rules automatically, and send alerts out.</p>
+        </header>
+        <div id="settings-body"></div>
+      </section>
+
+      <!-- Audit -->
+      <section class="view" id="view-audit" aria-labelledby="audit-title" hidden>
+        <header class="page-head">
+          <h1 id="audit-title" class="title">Audit log</h1>
+          <p class="page-intro">Every scan, fix, rollback and change is recorded with the exact before and after documents and API calls.</p>
+        </header>
+        <div class="table-wrap">
+          <table class="findings audit-table">
+            <thead><tr><th scope="col">Time</th><th scope="col">Action</th><th scope="col">What happened</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead>
+            <tbody id="audit-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Rules -->
+      <section class="view" id="view-rules" aria-labelledby="rules-title" hidden>
+        <header class="page-head">
+          <h1 id="rules-title" class="title">Detection rules</h1>
+          <p class="page-intro">The rule engine runs every rule against the normalised model. Each rule maps to a benchmark or best practice.</p>
+        </header>
+        <div class="table-wrap">
+          <table class="findings">
+            <thead><tr><th scope="col">Rule</th><th scope="col">What it checks</th><th scope="col">Default severity</th><th scope="col" class="col-seen">Reference</th></tr></thead>
+            <tbody id="rules-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="foot-cols">
+        <div><b>Analyse</b><a href="#overview">Overview</a><a href="#findings">Findings</a><a href="#paths">Attack paths</a><a href="#graph">Permission graph</a><a href="#access">Access explorer</a></div>
+        <div><b>Act</b><a href="#fixplan">Fix plan</a><a href="#leastpriv">Least privilege</a><a href="#approvals">Approvals</a></div>
+        <div><b>Govern</b><a href="#compliance">Compliance</a><a href="#alerts">Alerts</a><a href="#audit">Audit log</a><a href="#rules">Rules</a><a href="#settings">Settings</a></div>
+        <div><b>Reports &amp; account</b><a href="/api/reports/latest.pdf">PDF report</a><a href="/api/export/findings.csv">Findings CSV</a><a href="/api/export/scan.json">Scan JSON</a><a href="/logout">Sign out</a></div>
+      </div>
+      <p class="foot-note">CloudSentry · multi-cloud IAM misconfiguration scanner with auto-remediation · AWS + Azure</p>
+    </footer>
+  </div>
+
+  <!-- Scan progress -->
+  <div class="scrim" id="scan-scrim" hidden></div>
+  <div class="scan-modal" id="scan-modal" role="dialog" aria-modal="true" aria-labelledby="scan-modal-title" hidden>
+    <h2 id="scan-modal-title">Scanning AWS + Azure</h2>
+    <ol class="stages" id="stages"></ol>
+    <p class="scan-modal-foot" id="scan-modal-foot"></p>
+    <button type="button" class="btn" id="scan-modal-close" hidden>See results</button>
+  </div>
+
+  <!-- Finding detail drawer -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" hidden>
+    <div class="drawer-head">
+      <span class="sev-tag" id="d-sev"></span>
+      <button type="button" class="icon-btn" id="d-close" aria-label="Close finding details">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg>
+      </button>
+    </div>
+    <h2 id="d-title" class="drawer-title"></h2>
+    <dl class="facts" id="d-facts"></dl>
+    <p class="drawer-desc" id="d-desc"></p>
+    <div id="d-paths"></div>
+    <div class="fixbox" id="d-fix"></div>
+    <h3 class="subhead">How to fix it</h3>
+    <ol class="steps" id="d-steps"></ol>
+    <h3 class="subhead">Evidence</h3>
+    <pre class="code" id="d-evidence"></pre>
+  </aside>
+
+  <script src="{{ url_for('static', filename='js/motion.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/features.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

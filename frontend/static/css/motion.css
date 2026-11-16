@@ -1,0 +1,190 @@
+/* =====================================================================
+   CloudSentry motion layer - animations and smooth transitions.
+   Loaded after theme-sky.css. Purely visual; every animation is switched
+   off for people who ask their OS for reduced motion.
+   ===================================================================== */
+:root {
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --t-fast: .18s;
+  --t: .3s;
+}
+html { scroll-behavior: smooth; }
+
+/* ---------------------------------------------------------- keyframes */
+@keyframes viewIn   { from { opacity: 0; transform: translateY(16px); } }
+@keyframes rise     { from { opacity: 0; transform: translateY(18px); } }
+@keyframes fadeIn   { from { opacity: 0; } }
+@keyframes slideR   { from { opacity: 0; transform: translateX(26px); } }
+@keyframes slideDn  { from { opacity: 0; transform: translateY(-10px); } }
+@keyframes popIn    { from { opacity: 0; transform: scale(.94); } }
+@keyframes fill     { from { transform: scaleX(0); } }
+@keyframes wipe     { from { clip-path: polygon(0 0, 0 0, 0 78%, 0 100%); } }
+@keyframes wipeHero { from { clip-path: polygon(0 0, 0 0, 0 80%, 0 100%); } }
+@keyframes floatA   { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-14px, 12px); } }
+@keyframes floatB   { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(16px, -10px); } }
+@keyframes drift    { from { background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 0; }
+                      to   { background-position: -40px 10px, 30px -14px, -20px -10px, 24px 12px, -18px 8px, 0 0; } }
+@keyframes glow     { 0%, 100% { box-shadow: 0 4px 16px rgb(20 70 130 / .2); } 50% { box-shadow: 0 6px 26px rgb(255 255 255 / .75); } }
+@keyframes ping     { 0% { box-shadow: 0 0 0 0 rgb(47 154 91 / .55); } 80%, 100% { box-shadow: 0 0 0 7px rgb(47 154 91 / 0); } }
+@keyframes bump     { 0%, 100% { transform: scale(1); } 40% { transform: scale(1.25); } }
+@keyframes ripple   { to { transform: translate(-50%, -50%) scale(1); opacity: 0; } }
+@keyframes modalIn  { from { opacity: 0; transform: translateX(-50%) translateY(14px) scale(.97); } }
+@keyframes shine    { from { transform: translateX(-120%) skewX(-18deg); } to { transform: translateX(260%) skewX(-18deg); } }
+
+/* ---------------------------------------------------------- smooth state changes everywhere */
+.btn, .hero-cta, .nav a, .kpi, .panel, .chain, .chain-node, .fix-list button, .findings td, .seg span,
+.sev-toggles span, .pill, .menu-pop a, .menu-pop button, .foot-cols a, .icon-btn, .bell, .user-chip a,
+.search input, .graph-tools select, #view-settings select, #view-settings input, .login-form input,
+.demo-users button, .chain-link .chips button, .fix-chip, .cl-chip, .table-wrap, .graph-wrap, .cloudline, .mode {
+  transition: background-color var(--t) var(--ease), color var(--t) var(--ease), border-color var(--t) var(--ease),
+              box-shadow var(--t) var(--ease), transform var(--t) var(--ease), opacity var(--t) var(--ease),
+              filter var(--t) var(--ease);
+}
+.search input:focus, .graph-tools select:focus, #view-settings select:focus, #view-settings input:focus, .login-form input:focus {
+  outline: none; border-color: var(--action); box-shadow: 0 0 0 3px rgb(31 111 209 / .18); background-color: #fff;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* ---------- page / view transitions */
+  .view:not([hidden]) { animation: viewIn .5s var(--ease-out) both; }
+  .view:not(#view-overview) > .page-head { animation: wipe .7s var(--ease-out) both; }
+  .view:not(#view-overview) > .page-head .title { animation: popIn .5s var(--ease-out) .18s both; }
+  .view:not(#view-overview) > .page-head .page-intro { animation: rise .55s var(--ease-out) .28s both; }
+
+  /* ---------- top navigation: sliding underline */
+  .nav a { position: relative; }
+  .nav a[aria-current="page"] { box-shadow: none; }
+  .nav a::after {
+    content: ""; position: absolute; left: 8px; right: 8px; bottom: 0; height: 3px; background: var(--sky, #5fb6ee);
+    transform: scaleX(0); transform-origin: center; transition: transform .35s var(--ease-out), opacity .35s;
+    opacity: 0;
+  }
+  .nav a:hover::after { transform: scaleX(.5); opacity: .55; }
+  .nav a[aria-current="page"]::after { transform: scaleX(1); opacity: 1; }
+  .rail { animation: slideDn .45s var(--ease-out) both; }
+
+  /* ---------- hero: drifting light, floating rings, staggered text */
+  #view-overview > .page-head { animation: wipeHero .9s var(--ease-out) both, drift 18s ease-in-out 1s infinite alternate; }
+  #view-overview > .page-head::before { animation: floatA 9s ease-in-out infinite; }
+  #view-overview > .page-head::after { animation: floatB 11s ease-in-out infinite; }
+  #view-overview .headline { animation: rise .8s var(--ease-out) .25s both; }
+  #view-overview .scan-meta { animation: rise .8s var(--ease-out) .4s both; }
+  .hero-cta { animation: rise .8s var(--ease-out) .55s both, glow 3.2s ease-in-out 1.6s infinite; }
+
+  /* ---------- KPI tiles, meters and bars */
+  .kpis > .kpi { animation: rise .6s var(--ease-out) both; }
+  .kpis > .kpi:nth-child(2) { animation-delay: .08s; }
+  .kpis > .kpi:nth-child(3) { animation-delay: .16s; }
+  .kpis > .kpi:nth-child(4) { animation-delay: .24s; }
+  .meter span { transform-origin: left; animation: fill 1.1s var(--ease-out) .35s both; }
+  .sev-bar span { transform-origin: left; animation: fill .9s var(--ease-out) both; }
+  .sev-bar span:nth-child(2) { animation-delay: .1s; }
+  .sev-bar span:nth-child(3) { animation-delay: .2s; }
+  .sev-bar span:nth-child(4) { animation-delay: .3s; }
+  .kpi-delta { animation: popIn .4s var(--ease-out) .6s both; }
+
+  /* ---------- lists and table rows cascade in */
+  .fix-list li, .plan-steps li, .bfs-log li, .accounts li, .sev-legend li { animation: rise .45s var(--ease-out) both; }
+  .fix-list li:nth-child(2), .plan-steps li:nth-child(2), .accounts li:nth-child(2), .sev-legend li:nth-child(2) { animation-delay: .05s; }
+  .fix-list li:nth-child(3), .plan-steps li:nth-child(3), .sev-legend li:nth-child(3) { animation-delay: .1s; }
+  .fix-list li:nth-child(4), .plan-steps li:nth-child(4), .sev-legend li:nth-child(4) { animation-delay: .15s; }
+  .fix-list li:nth-child(5), .plan-steps li:nth-child(5) { animation-delay: .2s; }
+  .fix-list li:nth-child(n+6), .plan-steps li:nth-child(n+6) { animation-delay: .25s; }
+
+  .findings tbody tr { animation: fadeIn .35s var(--ease) both; }
+  .findings tbody tr:nth-child(2) { animation-delay: .03s; }
+  .findings tbody tr:nth-child(3) { animation-delay: .06s; }
+  .findings tbody tr:nth-child(4) { animation-delay: .09s; }
+  .findings tbody tr:nth-child(5) { animation-delay: .12s; }
+  .findings tbody tr:nth-child(6) { animation-delay: .15s; }
+  .findings tbody tr:nth-child(7) { animation-delay: .18s; }
+  .findings tbody tr:nth-child(n+8) { animation-delay: .21s; }
+
+  /* ---------- scroll reveal (motion.js adds .reveal / .in) */
+  .motion-ready .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
+  .motion-ready .reveal.in { opacity: 1; transform: none; }
+
+  /* ---------- hover lifts */
+  .kpi:hover, .chain-node:hover, .impact > div:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgb(30 50 80 / .16); }
+  .panel:hover, .table-wrap:hover, .chain:hover, .graph-wrap:hover { box-shadow: 0 8px 28px rgb(30 50 80 / .13); }
+  .btn:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 6px 16px rgb(31 111 209 / .28); }
+  .btn:active:not(:disabled) { transform: translateY(0) scale(.97); box-shadow: none; transition-duration: .08s; }
+  .btn-ghost:hover:not(:disabled) { box-shadow: 0 6px 16px rgb(31 111 209 / .14); }
+  .hero-cta:hover { transform: translateY(-2px); }
+  .fix-list button:hover { transform: translateX(4px); }
+  .foot-cols a:hover { transform: translateX(5px); }
+  .foot-cols a:hover::before { background: #9fd1ff; }
+  .chain-link .chips button:hover, .fix-chip:hover { transform: translateY(-1px); }
+  .bell:hover svg { animation: bump .5s var(--ease); }
+  .demo-users button:hover { transform: translateX(4px); }
+
+  /* ---------- shine sweep across primary buttons */
+  .btn { position: relative; overflow: hidden; isolation: isolate; }
+  .btn:not(.btn-ghost)::after {
+    content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 40%; z-index: -1; pointer-events: none;
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / .28), transparent);
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  .btn:not(.btn-ghost):hover::after { animation: shine .8s var(--ease); }
+  .ripple {
+    position: absolute; z-index: -1; border-radius: 50%; pointer-events: none;
+    width: 260px; height: 260px; background: rgb(255 255 255 / .35);
+    transform: translate(-50%, -50%) scale(0); animation: ripple .6s var(--ease-out) forwards;
+  }
+  .btn-ghost .ripple { background: rgb(31 111 209 / .18); }
+
+  /* ---------- overlays: drawer, scrim, modal, menus, banners */
+  .scrim:not([hidden]) { animation: fadeIn .25s var(--ease) both; }
+  .drawer:not([hidden]) { animation: slideR .38s var(--ease-out) both; }
+  .drawer:not([hidden]) > * { animation: rise .45s var(--ease-out) both; }
+  .drawer:not([hidden]) > :nth-child(2) { animation-delay: .06s; }
+  .drawer:not([hidden]) > :nth-child(3) { animation-delay: .1s; }
+  .drawer:not([hidden]) > :nth-child(4) { animation-delay: .14s; }
+  .drawer:not([hidden]) > :nth-child(5) { animation-delay: .18s; }
+  .drawer:not([hidden]) > :nth-child(n+6) { animation-delay: .22s; }
+  #fix-plan > * { animation: rise .4s var(--ease-out) both; }
+  .scan-modal:not([hidden]) { animation: modalIn .4s var(--ease-out) both; }
+  .stage { transition: color .35s var(--ease); }
+  .stage.done .st-dot { animation: bump .45s var(--ease); }
+  .menu-pop:not([hidden]) { animation: slideDn .2s var(--ease-out) both; transform-origin: top right; }
+  .banner:not([hidden]) { animation: slideDn .45s var(--ease-out) both; }
+  .cloudline:not([hidden]) { animation: fadeIn .5s var(--ease) both; }
+  .cl-chip { animation: popIn .4s var(--ease-out) both; }
+  .cl-chip + .cl-chip { animation-delay: .08s; }
+
+  /* ---------- live indicators */
+  .health.ok .dot { animation: ping 2.2s ease-out infinite; }
+  #bell-count:not([hidden]), .nav-badge:not([hidden]) { animation: bump .6s var(--ease) both; }
+  .badge-new { animation: popIn .4s var(--ease-out) both; }
+
+  /* ---------- graph */
+  .g-node rect, .g-edge { transition: fill .4s var(--ease), stroke .4s var(--ease), opacity .4s var(--ease), stroke-width .3s; }
+
+  /* ---------- login page */
+  .login-top { animation: slideDn .5s var(--ease-out) both; }
+  .login-hero-text h1 { animation: rise .9s var(--ease-out) .1s both; }
+  .login-hero-text p { animation: rise .9s var(--ease-out) .25s both; }
+  .login-hero-text .hero-tags span { animation: popIn .5s var(--ease-out) both; }
+  .login-hero-text .hero-tags span:nth-child(1) { animation-delay: .45s; }
+  .login-hero-text .hero-tags span:nth-child(2) { animation-delay: .53s; }
+  .login-hero-text .hero-tags span:nth-child(3) { animation-delay: .61s; }
+  .login-hero-text .hero-tags span:nth-child(4) { animation-delay: .69s; }
+  .widget { animation: slideR .7s var(--ease-out) .2s both; }
+  .widget + .widget { animation-delay: .35s; }
+  .login-body { animation: drift 22s ease-in-out infinite alternate; }
+  .login-body::before, .login-body::after {
+    content: ""; position: fixed; border-radius: 50%; pointer-events: none; z-index: 0;
+    background: radial-gradient(circle, rgb(255 255 255 / .35), transparent 65%);
+  }
+  .login-body::before { width: 260px; height: 260px; left: 8%; top: 58%; animation: floatA 10s ease-in-out infinite; }
+  .login-body::after { width: 340px; height: 340px; right: 6%; top: 6%; animation: floatB 13s ease-in-out infinite; }
+  .login-top, .login-wrap { position: relative; z-index: 1; }
+}
+
+/* Reduced motion: no animation, instant changes */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+}

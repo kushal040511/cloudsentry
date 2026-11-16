@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": "7e8f9a0b-1c2d-4e3f-8a4b-5c6d7e8f9a01",
+      "displayName": "Contractor (Partner Studio)",
+      "userPrincipalName": "contractor_partner-studio.example#EXT#@acme.onmicrosoft.com",
+      "mail": "contractor@partner-studio.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-30T02:12:00Z"
+      },
+      "mfaRegistered": false
+    },
+    {
+      "id": "8f9a0b1c-2d3e-4f4a-9b5c-6d7e8f9a0b12",
+      "displayName": "Ravi Kumar",
+      "userPrincipalName": "ravi.kumar@acme.example",
+      "userType": "Member",
+      "accountEnabled": true,
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-02T09:00:00Z"
+      },
+      "mfaRegistered": true
+    },
+    {
+      "id": "9a0b1c2d-3e4f-4a5b-8c6d-7e8f9a0b1c23",
+      "displayName": "Ops Migration",
+      "userPrincipalName": "ops.migration@acme.example",
+      "userType": "Member",
+      "accountEnabled": true,
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-28T09:00:00Z"
+      },
+      "mfaRegistered": false
+    }
+  ],
+  "servicePrincipals": [
+    {
+      "id": "5c6d7e8f-9a0b-4c1d-8e2f-3a4b5c6d7e8f",
+      "displayName": "github-actions-deployer",
+      "appId": "11111111-2222-4333-8444-555555555555",
+      "servicePrincipalType": "Application"
+    },
+    {
+      "id": "6d7e8f9a-0b1c-4d2e-9f3a-4b5c6d7e8f90",
+      "displayName": "invoice-sync",
+      "appId": "22222222-3333-4444-8555-666666666666",
+      "servicePrincipalType": "Application"
+    }
+  ],
+  "applications": [
+    {
+      "appId": "11111111-2222-4333-8444-555555555555",
+      "displayName": "github-actions-deployer",
+      "passwordCredentials": [
+        {
+          "keyId": "c0ffee00-1111-4222-8333-444455556666",
+          "displayName": "ci-secret",
+          "startDateTime": "2026-09-01T00:00:00Z",
+          "endDateTime": "2028-09-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "appId": "22222222-3333-4444-8555-666666666666",
+      "displayName": "invoice-sync",
+      "passwordCredentials": [
+        {
+          "keyId": "9e1d0000-aaaa-4bbb-8ccc-ddddeeeeffff",
+          "displayName": "prod",
+          "startDateTime": "2026-01-15T00:00:00Z",
+          "endDateTime": "2029-01-15T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

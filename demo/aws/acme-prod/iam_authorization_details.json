@@ -1,0 +1,295 @@
+{
+  "UserDetailList": [
+    {
+      "UserName": "ci-deploy",
+      "UserId": "AIDAEXAMPLECIDEPLOY01",
+      "Arn": "arn:aws:iam::418297305561:user/ci-deploy",
+      "CreateDate": "2025-08-11T09:12:00Z",
+      "GroupList": [],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "owner",
+          "Value": "platform"
+        }
+      ],
+      "UserPolicyList": [
+        {
+          "PolicyName": "deploy-inline",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Sid": "Deploy",
+                "Effect": "Allow",
+                "Action": [
+                  "iam:PassRole",
+                  "lambda:CreateFunction",
+                  "lambda:InvokeFunction",
+                  "lambda:UpdateFunctionCode"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "UserName": "alice.chen",
+      "UserId": "AIDAEXAMPLEALICE00001",
+      "Arn": "arn:aws:iam::418297305561:user/alice.chen",
+      "CreateDate": "2024-02-03T10:00:00Z",
+      "GroupList": [
+        "data-team"
+      ],
+      "AttachedManagedPolicies": [],
+      "UserPolicyList": [],
+      "Tags": []
+    },
+    {
+      "UserName": "bob.admin",
+      "UserId": "AIDAEXAMPLEBOB000001",
+      "Arn": "arn:aws:iam::418297305561:user/bob.admin",
+      "CreateDate": "2023-06-15T10:00:00Z",
+      "GroupList": [],
+      "UserPolicyList": [],
+      "Tags": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "AdministratorAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+        }
+      ]
+    },
+    {
+      "UserName": "legacy-reporter",
+      "UserId": "AIDAEXAMPLELEGACY0001",
+      "Arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+      "CreateDate": "2024-11-20T10:00:00Z",
+      "GroupList": [],
+      "UserPolicyList": [],
+      "Tags": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "legacy-reporter-access",
+          "PolicyArn": "arn:aws:iam::418297305561:policy/legacy-reporter-access"
+        }
+      ]
+    }
+  ],
+  "GroupDetailList": [
+    {
+      "GroupName": "data-team",
+      "Arn": "arn:aws:iam::418297305561:group/data-team",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "data-team",
+          "PolicyArn": "arn:aws:iam::418297305561:policy/data-team"
+        }
+      ]
+    }
+  ],
+  "RoleDetailList": [
+    {
+      "RoleName": "prod-admin",
+      "Arn": "arn:aws:iam::418297305561:role/prod-admin",
+      "CreateDate": "2024-05-01T10:00:00Z",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "BreakGlass",
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "*"
+            },
+            "Action": "sts:AssumeRole"
+          },
+          {
+            "Sid": "AutomationLambda",
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "AdministratorAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+        }
+      ],
+      "RolePolicyList": [],
+      "Tags": []
+    },
+    {
+      "RoleName": "analytics-reader",
+      "Arn": "arn:aws:iam::418297305561:role/analytics-reader",
+      "CreateDate": "2024-05-01T10:00:00Z",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::418297305561:root"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [],
+      "Tags": [],
+      "RolePolicyList": [
+        {
+          "PolicyName": "read-analytics",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:GetObject",
+                  "s3:ListBucket"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::acme-analytics-lake",
+                  "arn:aws:s3:::acme-analytics-lake/*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "RoleName": "lambda-basic-exec",
+      "Arn": "arn:aws:iam::418297305561:role/lambda-basic-exec",
+      "CreateDate": "2024-05-01T10:00:00Z",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [],
+      "Tags": [],
+      "RolePolicyList": [
+        {
+          "PolicyName": "logs",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:CreateLogStream",
+                  "logs:PutLogEvents"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "Policies": [
+    {
+      "PolicyName": "AdministratorAccess",
+      "Arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 2,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "data-team",
+      "Arn": "arn:aws:iam::418297305561:policy/data-team",
+      "DefaultVersionId": "v3",
+      "AttachmentCount": 1,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v3",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Sid": "Keys",
+                "Effect": "Allow",
+                "Action": "kms:*",
+                "Resource": "*"
+              },
+              {
+                "Sid": "Lake",
+                "Effect": "Allow",
+                "Action": [
+                  "s3:GetObject",
+                  "s3:ListBucket"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::acme-analytics-lake",
+                  "arn:aws:s3:::acme-analytics-lake/*"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "PolicyName": "legacy-reporter-access",
+      "Arn": "arn:aws:iam::418297305561:policy/legacy-reporter-access",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 1,
+      "PolicyVersionList": [
+        {
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Sid": "Reporting",
+                "Effect": "Allow",
+                "Action": [
+                  "s3:GetObject",
+                  "s3:ListBucket",
+                  "dynamodb:*",
+                  "ec2:*",
+                  "rds:*"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

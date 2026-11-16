@@ -1,0 +1,17 @@
+{
+  "AccountId": "770214889302",
+  "AccountAlias": "acme-staging",
+  "AccountSummary": {
+    "AccountMFAEnabled": 0,
+    "Users": 1,
+    "Roles": 1
+  },
+  "PasswordPolicy": {
+    "MinimumPasswordLength": 8,
+    "RequireSymbols": false,
+    "RequireNumbers": true,
+    "RequireUppercaseCharacters": false,
+    "RequireLowercaseCharacters": true,
+    "PasswordReusePrevention": null
+  }
+}

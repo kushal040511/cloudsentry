@@ -1,0 +1,1999 @@
+{
+ "Records": [
+  {
+   "eventTime": "2026-09-21T09:26:16Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-8.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-21T10:42:58Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.208",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-21T12:35:55Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.62",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-21T13:01:46Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "GetFunction",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.113.70",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-22T10:56:22Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.125",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-09-22.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-22T11:51:29Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-22T15:06:50Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.17",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-09-22.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-22T15:31:38Z",
+   "eventSource": "cloudtrail.amazonaws.com",
+   "eventName": "LookupEvents",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-22T17:10:20Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.235",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-23T02:49:55Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-23T09:02:15Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "GetFunction",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.169",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-23T10:33:17Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.101",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-09-23.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-23T10:42:46Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.75",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-09-23.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-23T11:11:23Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "PublishVersion",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.113.228",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-23T15:49:47Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.41",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-09-23.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-24T01:48:21Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-24T02:47:38Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-24T12:03:24Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "PublishVersion",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.69",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-24T12:39:32Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.16",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-09-24.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-24T13:09:46Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.192",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-24T13:53:51Z",
+   "eventSource": "kms.amazonaws.com",
+   "eventName": "Decrypt",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.193",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:kms:us-east-1:418297305561:key/2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-24T16:40:57Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "GetFunction",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.151",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-24T16:55:57Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.151",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-09-24.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-25T09:42:36Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "PublishVersion",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.104",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-25T12:55:16Z",
+   "eventSource": "cloudtrail.amazonaws.com",
+   "eventName": "LookupEvents",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-28T17:03:52Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-29T10:09:48Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-29T15:39:45Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "GetFunction",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.37",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-30T09:36:14Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.16",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-09-30.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-30T10:51:31Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "PublishVersion",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.195",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-30T12:06:22Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-30T14:43:54Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.41",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-30T15:52:12Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.110",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-09-30T16:34:18Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.22",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-09-30T16:49:54Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.113.99",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-01T01:10:04Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-01T13:17:43Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.19",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-01T17:12:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-9.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-02T01:08:08Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-02T02:20:13Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-02T02:43:23Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-02T13:00:08Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-4.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-05T01:39:53Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-05T02:23:11Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-05T17:49:00Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "PublishVersion",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.66",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-06T01:30:17Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-06T01:49:03Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-06T09:53:53Z",
+   "eventSource": "kms.amazonaws.com",
+   "eventName": "Decrypt",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.105",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:kms:us-east-1:418297305561:key/2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-06T11:18:58Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.150",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-10-06.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-06T12:25:14Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.186",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-06T12:31:24Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-8.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-06T12:57:04Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-06T16:30:23Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "GetAccountSummary",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-06T16:44:14Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.228",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-07T01:06:53Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-07T01:49:43Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-07T10:14:28Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "GetFunction",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.89",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-07T12:27:24Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-07T13:20:07Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.113.113",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-07T17:03:37Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.113.2",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-08T09:01:28Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "GetFunction",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.197",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-08T09:33:16Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-8.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-08T10:05:51Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.235",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-08T10:38:50Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.78",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-08T10:52:44Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.97",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-09T13:05:16Z",
+   "eventSource": "kms.amazonaws.com",
+   "eventName": "Decrypt",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.109",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:kms:us-east-1:418297305561:key/2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-09T17:31:23Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-8.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-12T01:45:47Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-12T02:35:53Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-12T10:34:19Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.246",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-12T11:00:02Z",
+   "eventSource": "kms.amazonaws.com",
+   "eventName": "Decrypt",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.68",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:kms:us-east-1:418297305561:key/2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-12T13:25:28Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-1.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-12T16:07:23Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.63",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-10-12.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-13T01:02:08Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-13T01:34:26Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-13T12:07:56Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-13T13:32:55Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.173",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-10-13.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-13T16:02:12Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-2.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-14T12:46:53Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.84",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-15T11:14:46Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-16T10:54:10Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "PublishVersion",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.30",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-16T11:23:53Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "GetFunction",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.113.63",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-16T17:10:31Z",
+   "eventSource": "kms.amazonaws.com",
+   "eventName": "Decrypt",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.82",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:kms:us-east-1:418297305561:key/2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-16T17:14:56Z",
+   "eventSource": "cloudtrail.amazonaws.com",
+   "eventName": "LookupEvents",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-19T10:43:59Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-19T13:41:20Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.226",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-19T15:05:16Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-5.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-20T01:29:28Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-20T12:25:06Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.189",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-20T15:17:17Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.20",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-10-20.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-21T11:00:57Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "PublishVersion",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.196",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-21T13:09:46Z",
+   "eventSource": "kms.amazonaws.com",
+   "eventName": "Decrypt",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.35",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:kms:us-east-1:418297305561:key/2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-21T13:10:12Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "UpdateFunctionCode",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.170",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-21T15:48:13Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.19",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-21T17:19:50Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.96",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-22T02:43:41Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-22T10:29:45Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-4.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-22T11:24:56Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.245.141",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-10-22.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-22T12:48:38Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "PublishVersion",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.44",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-22T14:34:19Z",
+   "eventSource": "kms.amazonaws.com",
+   "eventName": "Decrypt",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.172",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:kms:us-east-1:418297305561:key/2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-22T16:31:35Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.78",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-23T02:39:55Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-23T09:46:00Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "GetFunction",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.114.225",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:us-east-1:418297305561:function:orders-api"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-23T11:45:14Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.28",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-23T12:05:55Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-26T02:25:16Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-26T10:22:05Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-7.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-26T13:03:59Z",
+   "eventSource": "cloudtrail.amazonaws.com",
+   "eventName": "LookupEvents",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-26T15:56:51Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.36",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-28T17:32:31Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.4.17",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::418297305561:assumed-role/analytics-reader/etl"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/raw/part-4.json"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-29T02:30:29Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBucket",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "52.23.181.40",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/legacy-reporter",
+    "accessKeyId": "AKIAEXAMPLELEGACY9XZ"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/reports/summary.csv"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-30T10:04:56Z",
+   "eventSource": "cloudtrail.amazonaws.com",
+   "eventName": "LookupEvents",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.18",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/bob.admin"
+   },
+   "resources": [],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-30T14:02:33Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "103.21.244.192",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/alice.chen"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:s3:::acme-analytics-lake/daily/2026-10-30.parquet"
+    }
+   ],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-31T22:37:00Z",
+   "eventSource": "sts.amazonaws.com",
+   "eventName": "GetCallerIdentity",
+   "awsRegion": "eu-west-2",
+   "sourceIPAddress": "185.220.101.47",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-31T22:39:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListRoles",
+   "awsRegion": "eu-west-2",
+   "sourceIPAddress": "185.220.101.47",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-31T22:41:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "eu-west-2",
+   "sourceIPAddress": "185.220.101.47",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [],
+   "readOnly": true
+  },
+  {
+   "eventTime": "2026-10-31T22:43:00Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "CreateFunction",
+   "awsRegion": "eu-west-2",
+   "sourceIPAddress": "185.220.101.47",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:eu-west-2:418297305561:function:sys-update"
+    }
+   ],
+   "readOnly": false
+  },
+  {
+   "eventTime": "2026-10-31T22:45:00Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "InvokeFunction",
+   "awsRegion": "eu-west-2",
+   "sourceIPAddress": "185.220.101.47",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::418297305561:user/ci-deploy",
+    "accessKeyId": "AKIAEXAMPLECIDEP7Q2K"
+   },
+   "resources": [
+    {
+     "ARN": "arn:aws:lambda:eu-west-2:418297305561:function:sys-update"
+    }
+   ],
+   "readOnly": false
+  }
+ ]
+}

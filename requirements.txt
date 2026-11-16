@@ -7,6 +7,9 @@ azure-identity
 azure-mgmt-authorization
 azure-mgmt-storage
 msgraph-core
+requests
 networkx
 reportlab
 pytest
+moto
+cryptography

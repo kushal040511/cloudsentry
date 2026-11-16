@@ -1,0 +1,46 @@
+[
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-backups/providers/Microsoft.Storage/storageAccounts/stacmebackups01",
+    "name": "stacmebackups01",
+    "location": "centralindia",
+    "tags": {
+      "data-classification": "confidential",
+      "contains": "database backups"
+    },
+    "properties": {
+      "allowBlobPublicAccess": true,
+      "allowSharedKeyAccess": true,
+      "minimumTlsVersion": "TLS1_0",
+      "supportsHttpsTrafficOnly": true
+    }
+  },
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Storage/storageAccounts/stpaymentsprod",
+    "name": "stpaymentsprod",
+    "location": "centralindia",
+    "tags": {
+      "data-classification": "confidential",
+      "contains": "payment records"
+    },
+    "properties": {
+      "allowBlobPublicAccess": false,
+      "allowSharedKeyAccess": true,
+      "minimumTlsVersion": "TLS1_2",
+      "supportsHttpsTrafficOnly": true
+    }
+  },
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Storage/storageAccounts/stacmewebassets",
+    "name": "stacmewebassets",
+    "location": "centralindia",
+    "tags": {
+      "data-classification": "public"
+    },
+    "properties": {
+      "allowBlobPublicAccess": true,
+      "allowSharedKeyAccess": false,
+      "minimumTlsVersion": "TLS1_2",
+      "supportsHttpsTrafficOnly": true
+    }
+  }
+]

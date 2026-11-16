@@ -1,0 +1,140 @@
+[
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/providers/Microsoft.Authorization/roleDefinitions/8e3af657-a8ff-443c-a75c-2fe8c4bcb635",
+    "name": "8e3af657-a8ff-443c-a75c-2fe8c4bcb635",
+    "properties": {
+      "roleName": "Owner",
+      "type": "BuiltInRole",
+      "permissions": [
+        {
+          "actions": [
+            "*"
+          ],
+          "notActions": [],
+          "dataActions": [],
+          "notDataActions": []
+        }
+      ],
+      "assignableScopes": [
+        "/"
+      ]
+    }
+  },
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/providers/Microsoft.Authorization/roleDefinitions/b24988ac-6180-42a0-ab88-20f7382dd24c",
+    "name": "b24988ac-6180-42a0-ab88-20f7382dd24c",
+    "properties": {
+      "roleName": "Contributor",
+      "type": "BuiltInRole",
+      "permissions": [
+        {
+          "actions": [
+            "*"
+          ],
+          "notActions": [
+            "Microsoft.Authorization/*/Delete",
+            "Microsoft.Authorization/*/Write",
+            "Microsoft.Authorization/elevateAccess/Action"
+          ],
+          "dataActions": [],
+          "notDataActions": []
+        }
+      ],
+      "assignableScopes": [
+        "/"
+      ]
+    }
+  },
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/providers/Microsoft.Authorization/roleDefinitions/acdd72a7-3385-48ef-bd42-f606fba81ae7",
+    "name": "acdd72a7-3385-48ef-bd42-f606fba81ae7",
+    "properties": {
+      "roleName": "Reader",
+      "type": "BuiltInRole",
+      "permissions": [
+        {
+          "actions": [
+            "*/read"
+          ],
+          "notActions": [],
+          "dataActions": [],
+          "notDataActions": []
+        }
+      ],
+      "assignableScopes": [
+        "/"
+      ]
+    }
+  },
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/providers/Microsoft.Authorization/roleDefinitions/2a2b9908-6ea1-4ae2-8e65-a410df84e7d1",
+    "name": "2a2b9908-6ea1-4ae2-8e65-a410df84e7d1",
+    "properties": {
+      "roleName": "Storage Blob Data Reader",
+      "type": "BuiltInRole",
+      "permissions": [
+        {
+          "actions": [
+            "Microsoft.Storage/storageAccounts/blobServices/containers/read"
+          ],
+          "notActions": [],
+          "dataActions": [
+            "Microsoft.Storage/storageAccounts/blobServices/containers/blobs/read"
+          ],
+          "notDataActions": []
+        }
+      ],
+      "assignableScopes": [
+        "/"
+      ]
+    }
+  },
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/providers/Microsoft.Authorization/roleDefinitions/4d1b8f2e-0c3a-4e57-b0a1-9c2d3e4f5a61",
+    "name": "4d1b8f2e-0c3a-4e57-b0a1-9c2d3e4f5a61",
+    "properties": {
+      "roleName": "legacy-vm-operator",
+      "type": "CustomRole",
+      "updatedOn": "2025-07-02T10:00:00Z",
+      "permissions": [
+        {
+          "actions": [
+            "Microsoft.Compute/virtualMachines/start/action",
+            "Microsoft.Compute/virtualMachines/restart/action"
+          ],
+          "notActions": [],
+          "dataActions": [],
+          "notDataActions": []
+        }
+      ],
+      "assignableScopes": [
+        "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90"
+      ]
+    }
+  },
+  {
+    "id": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/providers/Microsoft.Authorization/roleDefinitions/7a9c1e3f-5b2d-4c6e-8f10-2b3c4d5e6f70",
+    "name": "7a9c1e3f-5b2d-4c6e-8f10-2b3c4d5e6f70",
+    "properties": {
+      "roleName": "ops-superuser",
+      "type": "CustomRole",
+      "updatedOn": "2026-04-11T10:00:00Z",
+      "description": "Temporary role for migration",
+      "permissions": [
+        {
+          "actions": [
+            "*"
+          ],
+          "notActions": [],
+          "dataActions": [
+            "*"
+          ],
+          "notDataActions": []
+        }
+      ],
+      "assignableScopes": [
+        "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90"
+      ]
+    }
+  }
+]

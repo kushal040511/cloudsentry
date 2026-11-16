@@ -1,0 +1,54 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "FixLabIdentitiesOnly",
+      "Effect": "Allow",
+      "Action": [
+        "iam:PutUserPolicy",
+        "iam:DeleteUserPolicy",
+        "iam:DetachUserPolicy",
+        "iam:UpdateAccessKey",
+        "iam:RemoveUserFromGroup",
+        "iam:PutRolePolicy",
+        "iam:DeleteRolePolicy",
+        "iam:DetachRolePolicy",
+        "iam:UpdateAssumeRolePolicy",
+        "iam:PutGroupPolicy",
+        "iam:DetachGroupPolicy"
+      ],
+      "Resource": [
+        "arn:aws:iam::*:user/cs-lab-*",
+        "arn:aws:iam::*:role/cs-lab-*",
+        "arn:aws:iam::*:group/cs-lab-*"
+      ]
+    },
+    {
+      "Sid": "FixLabManagedPolicies",
+      "Effect": "Allow",
+      "Action": [
+        "iam:CreatePolicyVersion",
+        "iam:DeletePolicyVersion"
+      ],
+      "Resource": "arn:aws:iam::*:policy/cs-lab-*"
+    },
+    {
+      "Sid": "FixLabBuckets",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutBucketPolicy",
+        "s3:DeleteBucketPolicy",
+        "s3:PutBucketPublicAccessBlock"
+      ],
+      "Resource": "arn:aws:s3:::cs-lab-*"
+    },
+    {
+      "Sid": "FixPasswordPolicy",
+      "Effect": "Allow",
+      "Action": [
+        "iam:UpdateAccountPasswordPolicy"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

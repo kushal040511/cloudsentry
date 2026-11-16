@@ -1,0 +1,1022 @@
+[
+ {
+  "eventTimestamp": "2026-03-24T11:24:40Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.39.193"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-03-30T12:43:29Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.65.27"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-03-31T14:17:47Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.66.44"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-04-09T12:21:00Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.13.13"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-04-14T12:51:43Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.17.77"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-04-21T15:11:01Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.57.112"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-04-30T14:06:31Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.41.137"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-05-06T11:05:44Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.82.176"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-05-19T11:12:26Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.31.46"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-05-19T13:16:56Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.88.224"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-06-03T14:38:19Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.89.176"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-06-09T11:58:32Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.73.235"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-06-12T10:03:34Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.39.120"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-06-29T12:34:03Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.68.67"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-07-06T14:38:19Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.69.232"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-07-08T14:26:24Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.96.141"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-07-16T13:25:24Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.19.115"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-07-20T14:37:43Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Web/sites/config/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Web/sites/pay-portal",
+  "httpRequest": {
+   "clientIpAddress": "49.36.85.78"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-21T14:01:41Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.106"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-22T09:08:26Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-1",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-23T10:55:49Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.173"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-23T11:11:54Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.86"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-23T15:27:24Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.75"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-24T10:18:18Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Resources/deployments/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Resources/deployments/deploy-510",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.118"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-24T10:24:12Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.66"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-25T13:43:26Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.250"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-28T10:30:26Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.170"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-28T12:06:43Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Resources/deployments/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Resources/deployments/deploy-573",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.15"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-29T14:28:33Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.161"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-29T16:06:16Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Sql/servers/databases/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-4",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-09-30T15:09:31Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-3",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-01T12:21:52Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-2",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-01T15:27:47Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.196"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-05T15:31:54Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.70"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-07T10:13:03Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-3",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-08T12:19:17Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Sql/servers/databases/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-4",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-08T16:12:00Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-2",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-09T12:57:23Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Resources/deployments/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Resources/deployments/deploy-234",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.114"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-13T10:58:41Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-3",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-16T10:27:40Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Resources/deployments/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Resources/deployments/deploy-596",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.9"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-19T10:30:53Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-3",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-19T11:16:55Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-3",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-19T14:16:17Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Resources/deployments/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Resources/deployments/deploy-723",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.183"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-20T11:57:43Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Sql/servers/databases/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-3",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-21T10:32:56Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.143"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-21T15:03:48Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.25"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-22T15:15:53Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.120"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-22T17:36:52Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.129"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-23T10:22:04Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Resources/deployments/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Resources/deployments/deploy-398",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.108"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-23T11:10:32Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.64"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-23T12:16:24Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-3",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-26T16:18:40Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-4",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-26T17:07:01Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.100"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-27T15:48:13Z",
+  "caller": "ops.migration@acme.example",
+  "operationName": {
+   "value": "Microsoft.Compute/virtualMachines/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-migration/providers/Microsoft.Compute/virtualMachines/vm-mig-2",
+  "httpRequest": {
+   "clientIpAddress": "103.21.244.40"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-28T09:52:13Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.223"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-28T11:28:45Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.199"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-29T12:39:50Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Web/sites/restart/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Web/sites/acme-web",
+  "httpRequest": {
+   "clientIpAddress": "140.82.113.241"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-30T02:14:00Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Storage/storageAccounts/listKeys/action"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Storage/storageAccounts/stpaymentsprod",
+  "httpRequest": {
+   "clientIpAddress": "45.155.205.233"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-30T02:17:00Z",
+  "caller": "contractor@partner-studio.example",
+  "operationName": {
+   "value": "Microsoft.Storage/storageAccounts/read"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-payments-prod/providers/Microsoft.Storage/storageAccounts/stpaymentsprod",
+  "httpRequest": {
+   "clientIpAddress": "45.155.205.233"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ },
+ {
+  "eventTimestamp": "2026-10-30T13:57:44Z",
+  "caller": "11111111-2222-4333-8444-555555555555",
+  "operationName": {
+   "value": "Microsoft.Resources/deployments/write"
+  },
+  "resourceId": "/subscriptions/b3f1c2e8-5a7d-4e0f-9c11-2d6a8e4f7b90/resourceGroups/rg-web/providers/Microsoft.Resources/deployments/deploy-373",
+  "httpRequest": {
+   "clientIpAddress": "140.82.112.74"
+  },
+  "status": {
+   "value": "Succeeded"
+  },
+  "category": {
+   "value": "Administrative"
+  }
+ }
+]

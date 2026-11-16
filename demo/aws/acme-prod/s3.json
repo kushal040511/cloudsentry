@@ -1,0 +1,63 @@
+{
+  "Buckets": [
+    {
+      "Name": "acme-customer-exports",
+      "CreationDate": "2024-03-01T00:00:00Z",
+      "Region": "us-east-1",
+      "Tags": [
+        {
+          "Key": "data-classification",
+          "Value": "confidential"
+        },
+        {
+          "Key": "contains",
+          "Value": "customer PII"
+        }
+      ],
+      "Policy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Sid\": \"LegacyCDN\", \"Effect\": \"Allow\", \"Principal\": \"*\", \"Action\": \"s3:GetObject\", \"Resource\": \"arn:aws:s3:::acme-customer-exports/*\"}]}",
+      "PublicAccessBlockConfiguration": {
+        "BlockPublicAcls": false,
+        "IgnorePublicAcls": false,
+        "BlockPublicPolicy": false,
+        "RestrictPublicBuckets": false
+      },
+      "ObjectCount": 2100000
+    },
+    {
+      "Name": "acme-analytics-lake",
+      "CreationDate": "2024-03-01T00:00:00Z",
+      "Region": "us-east-1",
+      "Tags": [
+        {
+          "Key": "data-classification",
+          "Value": "internal"
+        }
+      ],
+      "Policy": null,
+      "PublicAccessBlockConfiguration": {
+        "BlockPublicAcls": true,
+        "IgnorePublicAcls": true,
+        "BlockPublicPolicy": true,
+        "RestrictPublicBuckets": true
+      }
+    },
+    {
+      "Name": "acme-marketing-site",
+      "CreationDate": "2024-03-01T00:00:00Z",
+      "Region": "us-east-1",
+      "Tags": [
+        {
+          "Key": "data-classification",
+          "Value": "public"
+        }
+      ],
+      "Policy": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Sid\": \"Website\", \"Effect\": \"Allow\", \"Principal\": \"*\", \"Action\": \"s3:GetObject\", \"Resource\": \"arn:aws:s3:::acme-marketing-site/*\"}]}",
+      "PublicAccessBlockConfiguration": {
+        "BlockPublicAcls": true,
+        "IgnorePublicAcls": true,
+        "BlockPublicPolicy": false,
+        "RestrictPublicBuckets": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "UserDetailList": [
+    {
+      "UserName": "qa-bot",
+      "UserId": "AIDAEXAMPLEQABOT0001",
+      "Arn": "arn:aws:iam::770214889302:user/qa-bot",
+      "CreateDate": "2026-01-10T10:00:00Z",
+      "GroupList": [],
+      "AttachedManagedPolicies": [],
+      "Tags": [],
+      "UserPolicyList": [
+        {
+          "PolicyName": "qa",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:GetObject",
+                  "s3:PutObject"
+                ],
+                "Resource": "arn:aws:s3:::acme-staging-artifacts/*"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "GroupDetailList": [],
+  "RoleDetailList": [
+    {
+      "RoleName": "staging-deployer",
+      "Arn": "arn:aws:iam::770214889302:role/staging-deployer",
+      "CreateDate": "2026-01-10T10:00:00Z",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::418297305561:root"
+            },
+            "Action": "sts:AssumeRole",
+            "Condition": {
+              "StringEquals": {
+                "sts:ExternalId": "acme-deploy-7731"
+              }
+            }
+          }
+        ]
+      },
+      "AttachedManagedPolicies": [],
+      "Tags": [],
+      "RolePolicyList": [
+        {
+          "PolicyName": "deploy",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:PutObject"
+                ],
+                "Resource": "arn:aws:s3:::acme-staging-artifacts/*"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "Policies": []
+}

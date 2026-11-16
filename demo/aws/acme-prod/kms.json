@@ -1,0 +1,28 @@
+{
+  "Keys": [
+    {
+      "KeyId": "8f1c2a90-1b2c-4d5e-9f00-aa11bb22cc33",
+      "Arn": "arn:aws:kms:us-east-1:418297305561:key/8f1c2a90-1b2c-4d5e-9f00-aa11bb22cc33",
+      "Alias": "alias/billing-data",
+      "Description": "Encrypts invoices and billing exports",
+      "Tags": [
+        {
+          "TagKey": "data-classification",
+          "TagValue": "confidential"
+        }
+      ]
+    },
+    {
+      "KeyId": "2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff",
+      "Arn": "arn:aws:kms:us-east-1:418297305561:key/2b7d4e11-5c6a-4f8b-9d00-ccdd11ee22ff",
+      "Alias": "alias/analytics-lake",
+      "Description": "Encrypts the analytics data lake",
+      "Tags": [
+        {
+          "TagKey": "data-classification",
+          "TagValue": "internal"
+        }
+      ]
+    }
+  ]
+}

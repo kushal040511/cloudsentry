@@ -1,0 +1,22 @@
+{
+  "Buckets": [
+    {
+      "Name": "acme-staging-artifacts",
+      "CreationDate": "2026-01-10T00:00:00Z",
+      "Region": "us-east-1",
+      "Tags": [
+        {
+          "Key": "data-classification",
+          "Value": "internal"
+        }
+      ],
+      "Policy": null,
+      "PublicAccessBlockConfiguration": {
+        "BlockPublicAcls": true,
+        "IgnorePublicAcls": true,
+        "BlockPublicPolicy": true,
+        "RestrictPublicBuckets": true
+      }
+    }
+  ]
+}
